@@ -7,7 +7,7 @@ _Run by the `tester` agent (mode: pre-launch) before anything goes public. Each 
 **Works**
 - [ ] Every page loads with no console errors (Chrome, Safari, Firefox; latest versions)
 - [ ] Phone (375 px wide) and desktop (1440 px) layouts match the approved mockup
-- [ ] Main flow works end to end: tap a move, see +10 HP, reload, HP still there
+- [ ] Main flow works end to end for each tool: do the action, see HP, sign out and back in, HP still there
 - [ ] Daily limit per area holds (can't farm HP by repeated taps)
 - [ ] All links and buttons go somewhere real
 - [ ] All tests and lint pass in CI on the release commit
@@ -23,13 +23,14 @@ _Run by the `tester` agent (mode: pre-launch) before anything goes public. Each 
 - [ ] Images and video are our own generated assets; model terms checked and linked
 - [ ] No copyrighted music
 - [ ] Cookie or analytics notice present if any tracking is used
-- [ ] Privacy policy and terms linked (M3 onwards)
-- [ ] Health data: consent recorded, stored as decided, makers see totals only (M2 onwards)
+- [ ] Privacy policy and terms linked (M2 onwards)
+- [ ] Health data: consent recorded, stored as decided, makers see totals only (M1 onwards)
 
 **Security**
 - [ ] No secrets, keys or tokens in the repo or the page source
 - [ ] HTTPS on the public URL
-- [ ] Forms and uploads reject bad input (M2 onwards)
+- [ ] Forms and uploads reject bad input (M1 onwards)
+- [ ] No email addresses or personal data committed to the repo
 
 **Accessibility**
 - [ ] Text contrast at least WCAG AA (4.5:1 for body text)

@@ -1,6 +1,6 @@
 # Food photo (first tool)
 
-**Status: Gate 1, idea. Draft, needs Kimi's approval. No code yet (design first).**
+**Status: Gate 1, idea. Part of M1 (see `project/plans/M1-plan.md`, tasks M1-4, M1-6, M1-7). M1 scope: calories so far (estimate) and rest-of-day meals from seasonal food within a budget; photo input only if M1-4 picks it. No code yet (design first).**
 
 ## What it does
 A player takes a photo of their food and gets estimated calories and nutrition. The tool suggests dinner from ingredients they have at home; with none given, it suggests easy food for the weather and season. A dashboard tracks eating habits over time.

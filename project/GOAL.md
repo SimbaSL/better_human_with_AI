@@ -1,13 +1,14 @@
 # Goal
 
-**One goal:** people land on the site, pick today's move, and come back.
+**Current goal = Milestone 1, proof of concept:** Kimi and three testers use a food tool and a dance tool for a week, and they work.
 
 | | |
 |---|---|
-| What ships | Landing page (`index.html` + hero video), with "Pick today's move": one tap gives +10 HP and starts day 1, no sign-up, saved in the browser |
-| Deadline | **OPEN: Kimi to set** (proposed: 2027-01-31) |
-| How we measure | Share of visitors who tap a move on day 1, and share who return and tap again within 7 days |
-| Target | **OPEN: Kimi to set** (proposed: 30% tap on day 1, 10% return within 7 days) |
-| Out of scope until the goal is met | Accounts, real leaderboards, payments, photo analysis server |
+| What ships | Food tool (calories so far, rest-of-day meals from seasonal food within a budget) and dance tool, with accounts and HP |
+| Deadline | 2027-01-15 |
+| How we measure | The M1 acceptance criteria in `MILESTONES.md`, each checked by the `tester` |
+| Who | 1 test account + tester 1 to 3 (names and addresses kept out of this repo) |
 
-If a task does not move this goal, park it in `STATUS.md` under "Later".
+Later goals: M2 makers (2027-03-31), M3 money (2027-06-30). The goal moves to the next milestone only when the current one's criteria are met and Kimi approves.
+
+If a task does not move the current milestone, park it in `STATUS.md` under "Later".

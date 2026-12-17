@@ -17,8 +17,16 @@
 - Secrets, credentials, billing, CI or deploy config
 - Deleting data or files
 - Large architecture changes, or a new tool
-- Milestone set, milestone dates, and any date slip (see `project/MILESTONES.md`)
+- Milestone dates, scope changes, and any date slip (see `project/MILESTONES.md`)
+- Sign-off that a milestone's acceptance criteria are met
 - Any public launch: only after the `tester` pre-launch pass on `project/LAUNCH-TEST.md` shows no fails in "Must pass"
+
+## Milestone gate
+- The next milestone starts only when every acceptance criterion of the current one is met, the `tester` has checked it with evidence, and Kimi has signed off.
+- No work on a later milestone before that, except writing its plan.
+
+## Privacy in this repo
+- The repo is public. Never commit email addresses, names of testers or any personal data. Use "tester 1 to 3", "test account", "main email".
 
 ## When Kimi doesn't answer
 - Never auto-approve, never auto-deny.
