@@ -20,11 +20,11 @@ Side-by-side HTML mockups of the key screens (see `decision-options`, design sec
 - **Language:** pick for how reliably AI writes it. Default: TypeScript with `strict: true` for anything web; Python with strict type checking (mypy or pyright strict) only where the ML ecosystem needs it. Record the choice in `DECISIONS.md`.
 - **Tests first** for the logic (HP rules, limits, parsing). One end-to-end test of the happy path.
 - **Lint and type check** in CI (GitHub Actions) on every PR. Adding or changing CI config needs Kimi's approval.
-- Small PRs on `claude/` branches. Run the `checker` subagent once before asking for review.
+- Small PRs on `claude/` branches. Run the `tester` agent once before asking for review.
 - Dependencies: official or well-adopted only (see `biz-check` step 4).
 
 ## Gate 5: Ship
-Kimi approves the merge. Update `STATUS.md`, add a line to `DECISIONS.md`, mention it in the next `daily-brief`.
+Before anything public: `tester` pre-launch pass on `project/LAUNCH-TEST.md`, no fails in "Must pass". Kimi approves the merge. Update `STATUS.md`, add a line to `DECISIONS.md`, mention it in the next `daily-brief`.
 
 ## Done means
-Tests and lint pass in CI, the checker says pass, the README says how to run it, and Kimi merged it.
+Tests and lint pass in CI, the tester says pass, the README says how to run it, and Kimi merged it.

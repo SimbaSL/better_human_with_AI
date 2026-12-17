@@ -17,6 +17,8 @@
 - Secrets, credentials, billing, CI or deploy config
 - Deleting data or files
 - Large architecture changes, or a new tool
+- Milestone set, milestone dates, and any date slip (see `project/MILESTONES.md`)
+- Any public launch: only after the `tester` pre-launch pass on `project/LAUNCH-TEST.md` shows no fails in "Must pass"
 
 ## When Kimi doesn't answer
 - Never auto-approve, never auto-deny.
@@ -26,4 +28,4 @@
 ## Budget
 - Read only what is needed. Reuse findings from project memory and `DECISIONS.md`.
 - Flag before anything expensive (long research, big refactor, many subagent runs).
-- Use the `checker` subagent once per finished piece of work, not per step.
+- Use the `tester` agent once per finished piece of work, not per step. Run the `planner` when a milestone starts, when scope or dates change, and once a week.
